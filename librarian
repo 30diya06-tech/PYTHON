@@ -1,0 +1,44 @@
+"""The librarian module contains the librarian class for the
+   University Library Management. It contains and stores librarian Name,
+   librarian id and the librarian email"""
+ 
+
+class Librarian:
+
+ """To represent the Librarian of the university management system"""
+
+
+ """To initialise the details of the librarian"""
+
+ def __init__(self,librarian_id,librarian_name,librarian_email):
+  self.librarian_id=librarian_id
+  self.librarian_name=librarian_name
+  self.librarain_email=librarian_email
+
+ """To display all the details of the librarian"""
+
+ def display_librarian(self,librarian):
+   ("Librarian Name:",self.librarian_name)
+   print("Librarian ID:",self.librain_id)
+   print("Librarian email:",self.librarian_email)
+
+ """To add a new book"""
+
+ def add_book(self):
+  for book in book:
+   self.bookname=self.bookname.append
+ print("Book added Successfully!!")
+
+ """To remove a book"""
+
+ def remove_book(self):
+  for book in book:
+   self.bookname=self.bookname.remove
+ print("Book removed Successfully!!")
+
+ """To search for a book"""
+
+ def search_book(self):
+  for book in book:
+   if self.bookname== self.bookname:
+    print("Book found!!")
